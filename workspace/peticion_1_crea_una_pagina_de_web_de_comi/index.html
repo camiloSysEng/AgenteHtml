@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comida Rápida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Comida Rápida</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#comidas">Comidas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="comidas" class="section comidas">
+        <h2>Comidas Populares</h2>
+        <div class="container">
+            <div class="card" onclick="verDetalle('nuggets')">
+                <img src="images/nuggets.jpg" alt="Nuggets">
+                <h3>Nuggets de Pollo</h3>
+                <p>$5.99</p>
+            </div>
+            <div class="card" onclick="verDetalle('chicken-fries')">
+                <img src="images/chicken-fries.jpg" alt="Chicken Fries">
+                <h3>Fritas de Pollo</h3>
+                <p>$6.99</p>
+            </div>
+            <!-- más comidas... -->
+        </div>
+    </section>
+
+    <section id="contacto" class="section contacto">
+        <h2>Contacto</h2>
+        <div class="container">
+            <form onsubmit="enviarFormulario(event)">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono">
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>

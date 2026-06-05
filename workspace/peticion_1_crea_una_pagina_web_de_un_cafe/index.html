@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Café Bogotá</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Cabecera -->
+    <header class="cabecera">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo del Café Café Bogotá">
+            <h1>Café Café Bogotá</h1>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido -->
+    <main class="contenedor">
+        <section id="nosotros" class="seccion-nosotros">
+            <h2>Nuestra Historia</h2>
+            <p>Somos una cafetería de Bogotá que ha tenido una trayectoria reconocida por el sabor y calidad de nuestros productos.</p>
+        </section>
+
+        <section id="menu" class="seccion-menu">
+            <h2>Menú</h2>
+            <div class="card-container">
+                <!-- Productos -->
+                <article class="producto">
+                    <img src="images/producto1.jpg" alt="Producto 1">
+                    <h3>Descafeinado Organic</h3>
+                    <p>Suave y delicioso, perfecto para cualquier momento.</p>
+                    <button class="btn btn-primary">Comprar</button>
+                </article>
+
+                <!-- Productos -->
+                <article class="producto">
+                    <img src="images/producto2.jpg" alt="Producto 2">
+                    <h3>Capuchino Blanco</h3>
+                    <p>Sensación cremosa y saboroso, ideal para el desayuno.</p>
+                    <button class="btn btn-primary">Comprar</button>
+                </article>
+
+                <!-- Productos -->
+                <article class="producto">
+                    <img src="images/producto3.jpg" alt="Producto 3">
+                    <h3>Choco Trufado</h3>
+                    <p>Saboroso con trufa, perfecto para el final de un buen café.</p>
+                    <button class="btn btn-primary">Comprar</button>
+                </article>
+
+                <!-- Productos -->
+                <article class="producto">
+                    <img src="images/producto4.jpg" alt="Producto 4">
+                    <h3>Capuchino Crema</h3>
+                    <p>Sensación cremosa y saboroso, ideal para el desayuno.</p>
+                    <button class="btn btn-primary">Comprar</button>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="reservas" class="seccion-reservas">
+            <h2>Reservas</h2>
+            <form action="#" onsubmit="return reservar()">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <button class="btn btn-primary">Reservar</button>
+            </form>
+        </section>
+
+        <section id="contacto" class="seccion-contacto">
+            <h2>Contacto</h2>
+            <p>Av. Bolívar 123, Bogotá - Colombia</p>
+            <p>Teléfono: +57 1234567890</p>
+            <p>Email: info@cafecafebogota.com</p>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-de-pagina">
+        <p>&copy; 2023 Café Café Bogotá. Todos los derechos reservados.</p>
+    </footer>
